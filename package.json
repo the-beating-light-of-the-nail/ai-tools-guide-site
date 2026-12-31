@@ -3,14 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "AI Work 教程网 — WorkBuddy / Trae / Qoder 等 work 类 AI 工作助手中文教程站（VitePress）",
+  "description": "AI 资源与实践指南：工具、教程、Skills、工作流与原有工作台教程",
   "license": "MIT",
   "scripts": {
     "dev": "vitepress dev docs",
     "check": "node scripts/check-content.mjs",
-    "prebuild": "node scripts/check-content.mjs",
+    "prebuild": "node scripts/generate-hub.mjs --check && node scripts/check-content.mjs",
     "build": "vitepress build docs",
-    "preview": "vitepress preview docs"
+    "preview": "vitepress preview docs",
+    "hub:generate": "node scripts/generate-hub.mjs",
+    "hub:check": "node scripts/check-hub.mjs"
   },
   "devDependencies": {
     "mermaid": "^11.16.0",

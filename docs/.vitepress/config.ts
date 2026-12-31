@@ -118,6 +118,7 @@ export default withMermaid(
     lastUpdated: true,
     sitemap: {
       hostname: siteUrl,
+      transformItems: (items) => items.filter((item) => !/^search(?:\/|$)/.test(item.url.replace(/^\//, ""))),
     },
     transformHead({ page, pageData, siteConfig }) {
       // cleanUrls 下目录页带尾斜杠、普通页无扩展名，与 sitemap 中的 loc 保持一致；
@@ -125,7 +126,9 @@ export default withMermaid(
       const { prefix, key } = pageKey(page);
       const srcDir = siteConfig.srcDir;
       const canonical = `${siteUrl}/${prefix}${key}`;
-      const meta = LOCALES[prefix];
+      const baseMeta = LOCALES[prefix];
+      const hubPage = !prefix && (key === "" || /^(resources|skills|workflows|guides|topics|collections|search)(\/|$)/.test(key));
+      const meta = hubPage ? { ...baseMeta, siteName: "AI 资源集" } : baseMeta;
       const title = String(pageData.frontmatter.title ?? pageData.title ?? meta.siteName);
       const fullTitle = `${title} · ${meta.siteName}`;
       const description = String(pageData.frontmatter.description ?? meta.description);

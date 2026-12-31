@@ -1,0 +1,9 @@
+---
+layout: page
+title: "领域专题"
+description: "按任务领域聚合工具、教程、技能和工作流。"
+titleTemplate: ":title · AI 资源集"
+---
+
+<!-- generated: ai-hub -->
+<div class="hub-page"><div class="hub-crumb"><a href="/">首页</a> / 领域专题</div><header class="hub-intro"><h1>领域专题</h1><p>按任务领域聚合工具、教程、技能和工作流。</p></header><div class="hub-cards"><a class="hub-card" href="/topics/office/"><span class="hub-glyph">办</span><strong>办公协作</strong><span>文档、会议、邮件与日常交付</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/writing/"><span class="hub-glyph">文</span><strong>写作与翻译</strong><span>起草、修改、翻译与表达</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/coding/"><span class="hub-glyph">码</span><strong>编程开发</strong><span>写代码、排错、审查与部署</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/image/"><span class="hub-glyph">图</span><strong>图像设计</strong><span>配图、海报、修图与节点工作流</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/video/"><span class="hub-glyph">影</span><strong>视频制作</strong><span>分镜、生成、剪辑与数字人</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/audio/"><span class="hub-glyph">音</span><strong>音频语音</strong><span>转写、配音、声音处理</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/research/"><span class="hub-glyph">研</span><strong>学习研究</strong><span>资料阅读、学习与证据整理</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/data/"><span class="hub-glyph">数</span><strong>数据分析</strong><span>表格清洗、统计与可视化</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/automation/"><span class="hub-glyph">智</span><strong>自动化与 Agent</strong><span>多步骤任务、连接器与技能</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/marketing/"><span class="hub-glyph">营</span><strong>运营营销</strong><span>选题、内容计划与效果复盘</span><b>探索专题 →</b></a><a class="hub-card" href="/topics/life/"><span class="hub-glyph">创</span><strong>生活创作</strong><span>旅行计划、兴趣创作与个人整理</span><b>探索专题 →</b></a></div></div>
