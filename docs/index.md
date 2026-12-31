@@ -1,15 +1,12 @@
 ---
 layout: page
-sidebar: false
-title: 办公 AI 工作台实战教程
-description: 腾讯、字节、阿里三大厂办公 AI 工作台中文实战教程总站：WorkBuddy、豆包工作、千问办公、TraeWork、QoderWork 五大工作台，从下载安装到定时自动化与聊天窗远程指挥。
+title: AI 资源与实践指南
+titleTemplate: ":title · AI 资源集"
+description: 按任务浏览 AI 工具、教程、技能和工作流，查看来源与使用边界，并保留原有工作台教程入口。
 ---
 
 <script setup>
-import HomePortal from './.vitepress/theme/HomePortal.vue'
+import HubHome from './.vitepress/theme/HubHome.vue'
 </script>
 
-<HomePortal />
-
-<!-- 首页门户由 HomePortal 组件渲染：五大工作台、进阶专题（Skill/皮肤/案例）、内容溯源。
-     卡片数据维护在 .vitepress/theme/home-portal/data.ts（5 语言同构）。 -->
+<HubHome />

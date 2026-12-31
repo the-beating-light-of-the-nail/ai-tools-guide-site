@@ -309,25 +309,29 @@ const sidebar: LocaleConfig["themeConfig"]["sidebar"] = {
 
 export const zh = {
   lang: "zh-CN",
-  title: "AI Work 教程网",
-  titleTemplate: ":title · AI Work 教程网",
+  title: "AI 资源集",
+  titleTemplate: ":title · AI 资源集",
   description:
     "腾讯、字节、阿里三大厂办公 AI 工作台的中文实战教程总站：WorkBuddy、TraeWork、QoderWork、豆包工作、千问办公等给白领用的 work 类工具，从下载安装到第一个任务，覆盖技能、连接器、自动化与 IM 远程指挥。",
   themeConfig: {
-    siteTitle: "AI Work 教程网",
+    siteTitle: "AI 资源集",
+    logo: "/hub-mark.svg",
     nav: [
-      { text: "首页", link: "/" },
-      {
-        text: "WorkBuddy",
-        items: [
-          { text: "教程中心", link: "/workbuddy/" },
-          { text: "🎨 皮肤工坊", link: "/workbuddy/skins/" },
-        ],
-      },
-      { text: "豆包工作", link: "/doubaowork/" },
-      { text: "千问办公", link: "/qwenwork/" },
-      { text: "TraeWork", link: "/traework/" },
-      { text: "QoderWork", link: "/qoderwork/" },
+      { text: "工具资源", link: "/resources/" },
+      { text: "教程", link: "/guides/" },
+      { text: "Skills", link: "/skills/" },
+      { text: "工作流", link: "/workflows/" },
+      { text: "领域专题", link: "/topics/" },
+      { text: "组合专题", link: "/collections/" },
+      { text: "原站教程", items: [
+        { text: "工作台导览", link: "/workbenches/" },
+        { text: "WorkBuddy", link: "/workbuddy/" },
+        { text: "WorkBuddy 皮肤工坊", link: "/workbuddy/skins/" },
+        { text: "豆包工作", link: "/doubaowork/" },
+        { text: "千问办公", link: "/qwenwork/" },
+        { text: "TraeWork", link: "/traework/" },
+        { text: "QoderWork", link: "/qoderwork/" },
+      ] },
       { text: "关于", link: "/about" },
     ],
     sidebar,

@@ -1,8 +1,8 @@
-# ai-tools-guide-site · AI Work 教程网
+# ai-tools-guide-site · AI 资源集
 
 线上地址：**https://www.aiworkagent.org**
 
-专注「work」类 AI 工作助手（给白领处理文字与日常工作的工具）的中文教程站，当前覆盖三大厂四个办公 AI 工作台：**WorkBuddy**（腾讯）、**TraeWork**（字节）、**QoderWork**（阿里）、**豆包工作**（字节）。
+按任务整理 AI 工具、教程、Skills、工作流和领域专题。保留原有办公工作台教程：**WorkBuddy**（腾讯）、**TraeWork**（字节）、**QoderWork**（阿里）、**豆包工作**（字节）。
 
 基于 VitePress 构建，四板块各自独立侧边栏，均按「上手 → 扩展 → 案例 → 进阶 → 速查」五组组织：
 
@@ -14,6 +14,10 @@
 | 豆包工作 | `/doubaowork/` | 改编自 [DoubaoWorkGuide 指南](https://github.com/AlephAITech/DoubaoWorkGuide)（49 篇：上手 6 + 扩展 3 + 案例 35 + 进阶 2 + 速查 2 + 导览） |
 
 > 历史：站点早期曾覆盖程序员向的 Trae IDE 与 Qoder 编程平台教程，2026-08 起定位收敛为办公人群，旧板块已下线（`/trae/*`、`/qoder/*` 已 301 至对应 Work 版板块）。
+
+## 资源集
+
+首页按领域探索，另有工具资源库、教程、Skills、工作流与组合专题。资源清单维护、生成和部署检查见 [HUB-MAINTENANCE.md](./HUB-MAINTENANCE.md)。搜索在浏览器本地过滤，不上传关键词。
 
 ## 开发
 
